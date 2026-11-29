@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://bcqlorxl7xhlh"]
 
 [ext_resource type="PackedScene" uid="uid://cm0xoljngpsyv" path="res://Rooms/room.tscn" id="1_2ysmj"]
+[ext_resource type="PackedScene" uid="uid://d3f8c08lmtnly" path="res://Rooms/Furnitures and Traps/front_facing_door.tscn" id="2_6s3s5"]
 
 [node name="Area2Room1" unique_id=354325685 instance=ExtResource("1_2ysmj")]
 
@@ -15,3 +16,18 @@ position = Vector2(200, 232)
 
 [node name="Marker2D2" type="Marker2D" parent="Entrance" parent_id_path=PackedInt32Array(1290251783) index="1" unique_id=187245241]
 position = Vector2(216, 232)
+
+[node name="FrontFacingDoor" parent="Doors" parent_id_path=PackedInt32Array(484835316) index="0" unique_id=610126487 instance=ExtResource("2_6s3s5")]
+position = Vector2(224, 32)
+
+[node name="FrontFacingDoor2" parent="Doors" parent_id_path=PackedInt32Array(484835316) index="1" unique_id=963828528 instance=ExtResource("2_6s3s5")]
+position = Vector2(208, 240)
+
+[node name="Marker2D" type="Marker2D" parent="EnemyPositions" parent_id_path=PackedInt32Array(784821068) index="0" unique_id=948247797]
+position = Vector2(184, 168)
+
+[node name="Marker2D2" type="Marker2D" parent="EnemyPositions" parent_id_path=PackedInt32Array(784821068) index="1" unique_id=1719676241]
+position = Vector2(264, 88)
+
+[node name="Marker2D3" type="Marker2D" parent="EnemyPositions" parent_id_path=PackedInt32Array(784821068) index="2" unique_id=1602745837]
+position = Vector2(168, 72)
