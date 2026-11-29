@@ -83,6 +83,7 @@ func _spawn_rooms() -> void:
 				add_child(side_room)
 				side_room.global_position = room_side_exit.global_position - side_room_entrance.position
 				side_room.position += Vector2.RIGHT * side_room.force_offset_right * TILE_SIZE
+				side_room.room_number = room.room_number
 			if room.open_side_left:
 				var side_room: Node2D = SIDE_ROOMS_LEFT[randi() % SIDE_ROOMS_LEFT.size()].instantiate()
 				var side_room_tilemap: TileMap = side_room.get_node("TileMap")
@@ -95,3 +96,4 @@ func _spawn_rooms() -> void:
 				add_child(side_room)
 				side_room.global_position = room_side_exit.global_position - side_room_entrance.position
 				side_room.position += Vector2.RIGHT * side_room.force_offset_right * TILE_SIZE
+				side_room.room_number = room.room_number
