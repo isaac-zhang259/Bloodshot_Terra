@@ -15,18 +15,18 @@ const INTERMEDIATE_ROOMS_AREAS: Array = [INTERMEDIATE_ROOMS_AREA_0, INTERMEDIATE
 #2 unique side rooms per side per area
 const SIDE_ROOMS_RIGHT_AREA_0: Array = [preload("res://Rooms/Ruins/area_0_right_side_room_0.tscn"), preload("res://Rooms/Ruins/area_0_right_side_room_1.tscn")]
 const SIDE_ROOMS_RIGHT_AREA_1: Array = [preload("res://Rooms/Valley/area_1_right_side_room_0.tscn"), preload("res://Rooms/Valley/area_1_right_side_room_1.tscn")]
-const SIDE_ROOMS_RIGHT_AREA_2: Array = []
+const SIDE_ROOMS_RIGHT_AREA_2: Array = [preload("res://Rooms/City/area_2_right_side_room_0.tscn"), preload("res://Rooms/City/area_2_right_side_room_1.tscn")]
 const SIDE_ROOMS_RIGHT_AREAS: Array = [SIDE_ROOMS_RIGHT_AREA_0, SIDE_ROOMS_RIGHT_AREA_1, SIDE_ROOMS_RIGHT_AREA_2]
 
 const SIDE_ROOMS_LEFT_AREA_0: Array = [preload("res://Rooms/Ruins/area_0_left_side_room_0.tscn"), preload("res://Rooms/Ruins/area_0_left_side_room_1.tscn")]
 const SIDE_ROOMS_LEFT_AREA_1: Array = [preload("res://Rooms/Valley/area_1_left_side_room_0.tscn"), preload("res://Rooms/Valley/area_1_left_side_room_1.tscn")]
-const SIDE_ROOMS_LEFT_AREA_2: Array = []
+const SIDE_ROOMS_LEFT_AREA_2: Array = [preload("res://Rooms/City/area_2_left_side_room_0.tscn"), preload("res://Rooms/City/area_2_left_side_room_1.tscn")]
 const SIDE_ROOMS_LEFT_AREAS: Array = [SIDE_ROOMS_LEFT_AREA_0, SIDE_ROOMS_LEFT_AREA_1, SIDE_ROOMS_LEFT_AREA_2]
 
 #4 unique special rooms per area
 const SPECIAL_ROOMS_AREA_0: Array = [preload("res://Rooms/Ruins/area_0_special_room_0.tscn"), preload("res://Rooms/Ruins/area_0_special_room_1.tscn"), preload("res://Rooms/Ruins/area_0_special_room_2.tscn"), preload("res://Rooms/Ruins/area_0_special_room_3.tscn")]
 const SPECIAL_ROOMS_AREA_1: Array = [preload("res://Rooms/Valley/area_1_special_room_0.tscn"), preload("res://Rooms/Valley/area_1_special_room_1.tscn"), preload("res://Rooms/Valley/area_1_special_room_2.tscn"), preload("res://Rooms/Valley/area_1_special_room_3.tscn")]
-const SPECIAL_ROOMS_AREA_2: Array = []
+const SPECIAL_ROOMS_AREA_2: Array = [preload("res://Rooms/City/area_2_special_room_0.tscn"), preload("res://Rooms/City/area_2_special_room_1.tscn"), preload("res://Rooms/City/area_2_special_room_2.tscn"), preload("res://Rooms/City/area_2_special_room_3.tscn")]
 const SPECIAL_ROOMS_AREAS: Array = [SPECIAL_ROOMS_AREA_0, SPECIAL_ROOMS_AREA_1, SPECIAL_ROOMS_AREA_2]
 
 #3 unique end rooms per area
