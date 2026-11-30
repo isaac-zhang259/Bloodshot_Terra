@@ -4,6 +4,9 @@
 [ext_resource type="PackedScene" uid="uid://chxd5vrsiqxyh" path="res://Rooms/Furnitures and Traps/side_facing_door.tscn" id="2_goh6k"]
 [ext_resource type="PackedScene" uid="uid://dhyqj70yegg0p" path="res://Currencies and Shops/scrapyard shop/scrappy_character.tscn" id="3_ir4sp"]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_goh6k"]
+size = Vector2(16, 32)
+
 [node name="Area1RightSideRoom0" unique_id=354325685 instance=ExtResource("1_qv0l7")]
 
 [node name="TileMap" parent="." index="0" unique_id=293665720]
@@ -32,6 +35,10 @@ position = Vector2(264, 168)
 
 [node name="Marker2D3" type="Marker2D" parent="EnemyPositions" parent_id_path=PackedInt32Array(784821068) index="2" unique_id=239019762]
 position = Vector2(208, 104)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PlayerDetector" parent_id_path=PackedInt32Array(2100298285) index="0" unique_id=989858062]
+position = Vector2(136, 128)
+shape = SubResource("RectangleShape2D_goh6k")
 
 [node name="ScrappyCharacter" parent="." index="10" unique_id=322231290 instance=ExtResource("3_ir4sp")]
 position = Vector2(416, 128)

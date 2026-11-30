@@ -3,6 +3,9 @@
 [ext_resource type="PackedScene" uid="uid://cm0xoljngpsyv" path="res://Rooms/room.tscn" id="1_5nkee"]
 [ext_resource type="PackedScene" uid="uid://d3f8c08lmtnly" path="res://Rooms/Furnitures and Traps/front_facing_door.tscn" id="2_3yhbr"]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3yhbr"]
+size = Vector2(64, 32)
+
 [node name="Area2SpecialRoom3" unique_id=354325685 instance=ExtResource("1_5nkee")]
 
 [node name="TileMap" parent="." index="0" unique_id=293665720]
@@ -19,3 +22,8 @@ position = Vector2(248, 216)
 
 [node name="FrontFacingDoor" parent="Doors" parent_id_path=PackedInt32Array(484835316) index="0" unique_id=610126487 instance=ExtResource("2_3yhbr")]
 position = Vector2(288, 32)
+opened = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PlayerDetector" parent_id_path=PackedInt32Array(2100298285) index="0" unique_id=1124672349]
+position = Vector2(288, 64)
+shape = SubResource("RectangleShape2D_3yhbr")

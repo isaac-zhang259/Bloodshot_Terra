@@ -4,7 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://d3f8c08lmtnly" path="res://Rooms/Furnitures and Traps/front_facing_door.tscn" id="2_6mepn"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_thutw"]
-size = Vector2(32, 16)
+size = Vector2(48, 32)
 
 [node name="Area1SpecialRoom2" unique_id=354325685 instance=ExtResource("1_0stma")]
 
@@ -25,5 +25,5 @@ position = Vector2(304, 96)
 opened = false
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="PlayerDetector" parent_id_path=PackedInt32Array(2100298285) index="0" unique_id=883705253]
-position = Vector2(144, 192)
+position = Vector2(296, 128)
 shape = SubResource("RectangleShape2D_thutw")
